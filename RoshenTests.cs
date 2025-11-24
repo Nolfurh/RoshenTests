@@ -25,11 +25,16 @@ public class Tests
     [Test]
     public void Test1_BuyShipuchka()
     {
+        var candyToSearch = "Шипучка";
+        var city = "Київ";
+        var address = "Вул. Васильківська, 100-А";
+        var ordered = "Карамель Шипучка";
+
         var searchButton = driver.FindElement(By.CssSelector("div._lg\\:cell--5:nth-child(3) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > button:nth-child(2)"));
         searchButton.Click();
 
         var searchInput = driver.FindElement(By.CssSelector(".form-input"));
-        searchInput.SendKeys("Шипучка");
+        searchInput.SendKeys(candyToSearch);
 
         var candy_button = driver.FindElement(By.CssSelector(".search-popup__product"));
         candy_button.Click();
@@ -48,7 +53,7 @@ public class Tests
 
         var citySelectionInput = driver.FindElement(By.CssSelector(".is-open > div:nth-child(3) > div:nth-child(1) > input:nth-child(1)"));
         Thread.Sleep(2000);
-        citySelectionInput.SendKeys("Київ");
+        citySelectionInput.SendKeys(city);
         Thread.Sleep(1000);
         
         var cityDropdown = driver.FindElement(By.CssSelector(".is-open > div:nth-child(3) > ul:nth-child(2)"));
@@ -62,7 +67,7 @@ public class Tests
         shopDropDown.Click();
         var shopSelectionInput = driver.FindElement(By.CssSelector(".is-open > div:nth-child(3) > div:nth-child(1) > input:nth-child(1)"));
         Thread.Sleep(2000);
-        shopSelectionInput.SendKeys("Вул. Васильківська, 100-А");
+        shopSelectionInput.SendKeys(address);
         Thread.Sleep(1000);
 
         var shopDropdown = driver.FindElement(By.CssSelector(".is-open > div:nth-child(3) > ul:nth-child(2)"));
@@ -90,12 +95,15 @@ public class Tests
         var candy = driver.FindElement(By.CssSelector(".product-card--cart > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > div:nth-child(1) > a:nth-child(1)"));
         Console.WriteLine(candy.Text);
 
-        Assert.That(candy.Text, Is.EqualTo("Карамель Шипучка"));
+        Assert.That(candy.Text, Is.EqualTo(ordered));
     }
 
 
     [Test]
     public void Test2_Registration(){
+        var phone = "380001234567";
+        var password = "12345678";
+        
         var authButton = driver.FindElement(By.CssSelector("div._lg\\:cell--5:nth-child(3) > div:nth-child(1) > div:nth-child(2) > button:nth-child(2)"));
         Console.WriteLine(authButton);
         authButton.Click();
@@ -104,35 +112,41 @@ public class Tests
         registrationButton.Click();
 
         var phoneField = driver.FindElement(By.CssSelector("#phone1"));
-        phoneField.SendKeys("380001234567");
+        phoneField.SendKeys(phone);
 
         var passwordField = driver.FindElement(By.CssSelector("#register-form > div:nth-child(2) > div:nth-child(1) > div:nth-child(1) > input:nth-child(1)"));
-        passwordField.SendKeys("12345678");
+        passwordField.SendKeys(password);
 
         Assert.Pass();
     }
 
     [Test]
     public void Test3_Authorization(){
+        var phone = "380001234567";
+        var password = "12345678";
+        
         var authButton = driver.FindElement(By.CssSelector("div._lg\\:cell--5:nth-child(3) > div:nth-child(1) > div:nth-child(2) > button:nth-child(2)"));
         authButton.Click();
 
         var phoneField = driver.FindElement(By.CssSelector("#phone2"));
-        phoneField.SendKeys("380001234567");
+        phoneField.SendKeys(phone);
 
         var passwordField = driver.FindElement(By.CssSelector("#login-form > div:nth-child(2) > div:nth-child(1) > div:nth-child(1) > input:nth-child(1)"));
-        passwordField.SendKeys("12345678");
+        passwordField.SendKeys(password);
 
         Assert.Pass();
     }
 
     [Test]
     public void Test4_FindShop(){
+        var inputAddress = "Васильківська";
+        var exactAddress = "Вул. Васильківська, 100-А";
+        
         var shopsButton = driver.FindElement(By.CssSelector("div._lg\\:cell--5:nth-child(1) > div:nth-child(1) > div:nth-child(2) > a:nth-child(1)"));
         shopsButton.Click();
 
         var addressInput = driver.FindElement(By.CssSelector(".branches__block > div:nth-child(1) > div:nth-child(1) > input:nth-child(1)"));
-        addressInput.SendKeys("Васильківська");
+        addressInput.SendKeys(inputAddress);
 
         var shop = driver.FindElement(By.CssSelector("div.store-wrapper:nth-child(4) > label:nth-child(2)"));
         shop.Click();
@@ -143,7 +157,7 @@ public class Tests
 
         var shopOnMap = driver.FindElement(By.CssSelector("._pr-xs"));
 
-        Assert.That(shopOnMap.Text, Is.EqualTo("Вул. Васильківська, 100-А"));
+        Assert.That(shopOnMap.Text, Is.EqualTo(exactAddress));
     }
 
     [Test]
