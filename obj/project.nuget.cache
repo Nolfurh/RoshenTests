@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "dgSpecHash": "p6HREzH5bjg=",
+  "dgSpecHash": "T5bgO3WwMjU=",
   "success": true,
   "projectFilePath": "/mnt/f/Магістратура/Методи забезпечення якості програмних систем/RoshenTests/RoshenTests.csproj",
   "expectedPackageFiles": [
@@ -13,8 +13,7 @@
     "/home/archer/.nuget/packages/nunit/4.2.2/nunit.4.2.2.nupkg.sha512",
     "/home/archer/.nuget/packages/nunit.analyzers/4.4.0/nunit.analyzers.4.4.0.nupkg.sha512",
     "/home/archer/.nuget/packages/nunit3testadapter/4.6.0/nunit3testadapter.4.6.0.nupkg.sha512",
-    "/home/archer/.nuget/packages/selenium.webdriver/4.38.0/selenium.webdriver.4.38.0.nupkg.sha512",
-    "/home/archer/.nuget/packages/system.reflection.metadata/1.6.0/system.reflection.metadata.1.6.0.nupkg.sha512"
+    "/home/archer/.nuget/packages/selenium.webdriver/4.38.0/selenium.webdriver.4.38.0.nupkg.sha512"
   ],
   "logs": []
 }
