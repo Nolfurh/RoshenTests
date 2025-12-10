@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("RoshenTests")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8d10cd52a595276fa427015650d64c3616c9b807")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+964b57bc572fdbaf2a30da28e135dcec8420eb0e")]
 [assembly: System.Reflection.AssemblyProductAttribute("RoshenTests")]
 [assembly: System.Reflection.AssemblyTitleAttribute("RoshenTests")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
